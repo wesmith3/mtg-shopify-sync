@@ -1,0 +1,1 @@
+# mtg-shopify-sync
